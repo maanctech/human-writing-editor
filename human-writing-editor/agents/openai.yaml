@@ -1,0 +1,4 @@
+interface:
+  display_name: "Human Writing Editor"
+  short_description: "Edit for substance, factual accuracy and individual voice"
+  default_prompt: "Use $human-writing-editor to revise my draft for clarity while preserving my meaning and voice."
